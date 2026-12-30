@@ -87,8 +87,8 @@ types/
 ```
 
 Each component folder contains the component (`.tsx`) and its styles
-(`.module.css`). The shared `Note`, `NoteTag`, and `NoteFormValues` types live in
-`types/note.ts`. The HTTP functions are split into separate modules under
+(`.module.css`). The shared `Note`, `NoteTag`, and `NoteFormValues` types live
+in `types/note.ts`. The HTTP functions are split into separate modules under
 `lib/api/`, and the Zustand store lives in `lib/store/noteStore.ts`.
 
 ## Getting started
