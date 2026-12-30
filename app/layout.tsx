@@ -3,7 +3,15 @@ import Header from '@/components/Header/Header';
 import TanStackProvider from '@/components/TanStackProvider/TanStackProvider';
 import 'modern-normalize/modern-normalize.css';
 import type { Metadata } from 'next';
+import { Roboto } from 'next/font/google';
 import './globals.css';
+
+const roboto = Roboto({
+  weight: ['400', '500', '700'],
+  subsets: ['latin', 'cyrillic'],
+  variable: '--font-roboto',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: 'NoteHub',
@@ -18,7 +26,7 @@ interface RootLayoutProps {
 const RootLayout = ({ children, modal }: RootLayoutProps) => {
   return (
     <html lang="en">
-      <body>
+      <body className={roboto.variable}>
         <TanStackProvider>
           <Header />
           {children}
