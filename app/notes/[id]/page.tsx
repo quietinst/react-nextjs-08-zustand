@@ -4,11 +4,40 @@ import {
   QueryClient,
   dehydrate,
 } from '@tanstack/react-query';
+import type { Metadata } from 'next';
 import NoteDetailsClient from './NoteDetails.client';
 
 interface NoteDetailsProps {
   params: Promise<{ id: string }>;
 }
+
+export const generateMetadata = async ({
+  params,
+}: NoteDetailsProps): Promise<Metadata> => {
+  const { id } = await params;
+  const note = await fetchNoteById(id);
+
+  const description =
+    note.content.length > 160 ? `${note.content.slice(0, 160)}…` : note.content;
+
+  return {
+    title: `${note.title} | NoteHub`,
+    description,
+    openGraph: {
+      title: `${note.title} | NoteHub`,
+      description,
+      url: `https://notehub.com/notes/${id}`,
+      images: [
+        {
+          url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',
+          width: 1536,
+          height: 1024,
+          alt: `NoteHub note: ${note.title}`,
+        },
+      ],
+    },
+  };
+};
 
 const NoteDetails = async ({ params }: NoteDetailsProps) => {
   const { id } = await params;
