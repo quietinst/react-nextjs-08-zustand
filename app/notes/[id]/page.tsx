@@ -26,7 +26,7 @@ export const generateMetadata = async ({
     openGraph: {
       title: `${note.title} | NoteHub`,
       description,
-      url: `https://notehub.com/notes/${id}`,
+      url: `https://react-nextjs-08-zustand.vercel.app/notes/${id}`,
       images: [
         {
           url: 'https://ac.goit.global/fullstack/react/notehub-og-meta.jpg',

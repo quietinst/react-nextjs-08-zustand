@@ -1,6 +1,6 @@
 # 08 — NoteHub (SEO and Zustand)
 
-🔗 [Live demo](https://your-app.vercel.app)
+🔗 [Live demo](https://react-nextjs-08-zustand.vercel.app)
 
 A note-taking app: browse your notes, filter them by tag, search them, create
 new ones, delete the ones you no longer need, and open the details of a single
