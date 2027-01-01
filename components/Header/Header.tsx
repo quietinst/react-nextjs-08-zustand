@@ -4,7 +4,7 @@ import styles from './Header.module.css';
 const Header = () => {
   return (
     <header className={styles.header}>
-      <Link href="/" aria-label="Home" className={styles.headerLink}>
+      <Link href="/" className={styles.headerLink}>
         NoteHub
       </Link>
       <nav aria-label="Main Navigation">

@@ -9,7 +9,7 @@ const NotesLayout = ({ children, sidebar }: NotesLayoutProps) => {
   return (
     <section className={styles.container}>
       <aside className={styles.sidebar}>{sidebar}</aside>
-      <div className={styles.notesWrapper}>{children}</div>
+      <main className={styles.notesWrapper}>{children}</main>
     </section>
   );
 };
